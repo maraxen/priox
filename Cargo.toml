@@ -1,0 +1,15 @@
+[package]
+name = "priox_rust"
+version = "0.1.0"
+edition = "2021"
+
+[lib]
+name = "priox_rust"
+crate-type = ["cdylib"]
+path = "rust_extension/src/lib.rs"
+
+[dependencies]
+pyo3 = { version = "0.20", features = ["extension-module", "abi3-py311"] }
+numpy = "0.20"
+pdbtbx = "0.11"
+thiserror = "1.0"
